@@ -1,0 +1,66 @@
+# Compiled object files
+*.o
+*.obj
+*.pch
+*.pdb
+*.exe
+*.dll
+*.app
+*.dylib
+*.lib
+*.so
+
+# Precompiled Headers
+*.gch
+*.pch
+
+# Compiled Dynamic libraries
+*.dll
+*.so
+*.dylib
+
+# Compiled Static libraries
+*.a
+*.lib
+
+# Binaries
+Binaries/*
+Plugins/*/Binaries/*
+Build/*
+
+# Intermediate build files
+Intermediate/*
+Plugins/*/Intermediate/*
+
+# Saved local files
+Saved/*
+*.sdf
+*.suo
+*.opensdf
+*.sln
+*.xcodeproj
+*.xcworkspace
+*.xcuserdata/
+
+# User-specific files
+*.user
+*.userprefs
+*.sublime-workspace
+*.sublime-project
+*.opensdf
+*.VC.db
+*.VC.opendb
+
+# Crash reports
+*.log
+*.dmp
+
+# Config files that shouldn’t be tracked
+DerivedDataCache/*
+.vs/
+.vscode/
+
+# Ignore OS-specific files
+.DS_Store
+Thumbs.db
+desktop.ini
